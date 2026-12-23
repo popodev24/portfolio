@@ -16,8 +16,7 @@ const handCoded = [
     name: "Coffee Shop",
     text: "A coffee shop site with menu filters, favourites, a demo cart and animations.",
     live: "https://mycoffeeshop-dusky.vercel.app/",
-    code: "https://github.com/popodev24/mycoffeeshop",
-    note: "Upgraded with AI help"
+    code: "https://github.com/popodev24/mycoffeeshop"
   },
   {
     name: "To-do app",
