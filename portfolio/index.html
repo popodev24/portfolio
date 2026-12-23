@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mpho Mbele | Developer portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="wrap">
+    <strong>Mpho Mbele</strong>
+    <div><a href="#about">About</a><a href="#education">Education</a><a href="#ai">AI apps</a><a href="#hand">Hand-coded</a></div>
+  </nav>
+
+  <header class="wrap hero">
+    <div>
+      <h1>I build web apps that make hard things simpler.</h1>
+      <p>IT graduate in software development from South Africa. I code with HTML, CSS and JavaScript, and build bigger apps with AI tools.</p>
+      <div class="actions">
+        <a class="button" href="#ai">See my work</a>
+        <a class="button outline" href="cv.pdf" download>Download CV</a>
+        <a class="button outline" href="https://github.com/popodev24">GitHub</a>
+        <a class="button outline" href="mailto:mphombele399@gmail.com">Email me</a>
+      </div>
+    </div>
+    <img src="photo.jpg" alt="Mpho Mbele in a black suit">
+  </header>
+
+  <main>
+    <section id="about" class="wrap block reveal">
+      <h2>About me</h2>
+      <p>I’m Mpho, a software development graduate based in Germiston, Johannesburg. I enjoy turning confusing, repetitive tasks into simple tools, like job searching or understanding your legal rights.</p>
+      <p>I write HTML, CSS, JavaScript and Python, use AI tools to build bigger apps, and I’m currently learning n8n for automation.</p>
+    </section>
+
+    <section id="education" class="edu">
+      <div class="wrap">
+        <h2>Education</h2>
+        <ol class="timeline">
+          <li class="reveal">
+            <h3>Higher Certificate in IT (Software Development)</h3>
+            <p>Rosebank International (formerly Rosebank College), 2026. Specialising in mobile app and web development. Graduation expected February or March 2027.</p>
+          </li>
+          <li class="reveal">
+            <h3>Grade 12 (Matric)</h3>
+            <p>Mountainview High School</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+    <section id="ai" class="band">
+      <div class="wrap">
+        <h2>Built with AI</h2>
+        <p>I planned, directed and tested these using AI coding tools.</p>
+        <div class="grid">
+          <article class="card">
+            <h3>PlugMe</h3>
+            <p>AI job search that reads your CV and matches you with jobs in South Africa.</p>
+            <p class="tech">Next.js, Supabase, Gemini</p>
+            <p><a href="https://plugme-five.vercel.app">Open app</a><a href="https://github.com/popodev24/plugme">View code</a></p>
+          </article>
+          <article class="card">
+            <h3>LawBuddy</h3>
+            <p>Describe a legal problem in plain language and get relevant laws and next steps.</p>
+            <p class="tech">JavaScript, Node.js, OpenRouter</p>
+            <p><a href="https://lawbuddy-topaz.vercel.app">Open app</a><a href="https://github.com/popodev24/lawbuddy">View code</a></p>
+          </article>
+          <article class="card">
+            <h3>LizAI</h3>
+            <p>QR code check-in and check-out for tracking school attendance.</p>
+            <p class="tech">Web app</p>
+            <p><a href="https://liz-ai-attendance.vercel.app">Open app</a><a href="https://github.com/popodev24/liz-ai-attendance">View code</a></p>
+          </article>
+          <article class="card empty">
+            <h3>Next app</h3>
+            <p>Something new is on the way.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="hand" class="wrap">
+      <h2>Coded by hand</h2>
+      <p>Written by me, without AI.</p>
+      <div class="grid" id="hand-grid"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
